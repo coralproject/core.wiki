@@ -1,6 +1,5 @@
 ### Workflows and steps
 
-## Code
 https://github.com/coralproject/core/tree/master/pkg/flow
 
 A step is something that happens.  Under the hood it is a call to a function.  A well design step is a single thing that happens with a simple explanation of what it is.
