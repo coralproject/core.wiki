@@ -5,7 +5,9 @@ The following data packets are calculated by the stats layer.
 
 ## users_stats
 
-The users_stats field contains all of the fields in the users table with the addition of a stats field.  
+The users_stats collection contains all of the fields in the users table with the addition of a stats field.  
+
+### Why another collection?
 
 Stats objects will be huge.  Having a separate collection will allow all non stats related queries to run as expected against the users table without returning a tremendous amount of unneeded data.
 
