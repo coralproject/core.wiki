@@ -55,6 +55,7 @@ This is the atomic type for one slice of stats.
 	users: {   // array of users performed actions on
 		"user_id": count
   	},
+        sections: []
   	comments: [] // array of comments ...
   	assets: [] 
 }
